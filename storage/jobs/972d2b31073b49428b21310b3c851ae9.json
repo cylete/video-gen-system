@@ -1,0 +1,21 @@
+{
+  "job_id": "972d2b31073b49428b21310b3c851ae9",
+  "status": "succeeded",
+  "prompt": "Two anthropomorphic cats in comfy boxing gear and bright gloves fight intensely on a spotlighted stage.",
+  "size": "832*480",
+  "created_at": "2026-03-05T06:30:32.407728+00:00",
+  "gpu_ids": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "started_at": "2026-03-05T06:30:32.408815+00:00",
+  "finished_at": "2026-03-05T07:00:50.851725+00:00",
+  "error": null,
+  "output_file": "972d2b31073b49428b21310b3c851ae9.mp4",
+  "command": "CUDA_VISIBLE_DEVICES=0,1,3,4,5,6,7 conda run --no-capture-output -n Wan2.2 torchrun --nproc_per_node=7 generate.py --task t2v-A14B --size '832*480' --ckpt_dir ./Wan2.2-T2V-A14B --dit_fsdp --t5_fsdp --ulysses_size 1 --prompt 'Two anthropomorphic cats in comfy boxing gear and bright gloves fight intensely on a spotlighted stage.' --save_file /home/ubuntu/zxt/video-gen-system/storage/outputs/972d2b31073b49428b21310b3c851ae9.mp4 --offload_model True --t5_cpu"
+}

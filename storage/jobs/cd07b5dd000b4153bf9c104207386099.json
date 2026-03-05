@@ -1,0 +1,12 @@
+{
+  "job_id": "cd07b5dd000b4153bf9c104207386099",
+  "status": "failed",
+  "prompt": "Two anthropomorphic cats in comfy boxing gear and bright gloves fight intensely on a spotlighted stage.",
+  "size": "1280*720",
+  "created_at": "2026-02-27T09:11:15.765251+00:00",
+  "started_at": "2026-02-27T09:11:15.765791+00:00",
+  "finished_at": "2026-02-27T09:12:38.939247+00:00",
+  "error": "Command '['conda', 'run', '--no-capture-output', '-n', 'Wan2.2', 'torchrun', '--nproc_per_node', '4', 'generate.py', '--task', 't2v-A14B', '--size', '1280*720', '--ckpt_dir', './Wan2.2-T2V-A14B', '--ulysses_size', '4', '--prompt', 'Two anthropomorphic cats in comfy boxing gear and bright gloves fight intensely on a spotlighted stage.', '--save_file', '/home/ubuntu/zxt/video-gen-system/storage/outputs/cd07b5dd000b4153bf9c104207386099.mp4', '--dit_fsdp', '--t5_fsdp', '--offload_model', 'True', '--t5_cpu']' returned non-zero exit status 1.",
+  "output_file": null,
+  "command": null
+}

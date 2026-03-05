@@ -1,0 +1,12 @@
+{
+  "job_id": "ad66e6f099ec484cb55833b6d540475f",
+  "status": "failed",
+  "prompt": "Wide shot, ethereal lighting illuminating a young woman with long, flowing black hair and vibrant, colorful wings resembling stained glass, delicately touching her chest in a moonlit forest clearing. The camera slowly dollies in, revealing her face as tears of joy stream down her cheeks, a single firefly landing gently on her outstretched hand, its light mirroring the stars twinkling above the ancient trees, cinematic color grading, the forest alive with soft ambient glow.",
+  "size": "1280*720",
+  "created_at": "2026-02-27T03:12:17.171265+00:00",
+  "started_at": "2026-02-27T03:12:17.171863+00:00",
+  "finished_at": "2026-02-27T03:25:44.164835+00:00",
+  "error": "Command '['conda', 'run', '--no-capture-output', '-n', 'Wan2.2', 'torchrun', '--nproc_per_node', '8', 'generate.py', '--task', 't2v-A14B', '--size', '1280*720', '--ckpt_dir', './Wan2.2-T2V-A14B', '--ulysses_size', '8', '--prompt', 'Wide shot, ethereal lighting illuminating a young woman with long, flowing black hair and vibrant, colorful wings resembling stained glass, delicately touching her chest in a moonlit forest clearing. The camera slowly dollies in, revealing her face as tears of joy stream down her cheeks, a single firefly landing gently on her outstretched hand, its light mirroring the stars twinkling above the ancient trees, cinematic color grading, the forest alive with soft ambient glow.', '--save_file', '/home/ubuntu/zxt/video-gen-system/storage/outputs/ad66e6f099ec484cb55833b6d540475f.mp4', '--dit_fsdp', '--t5_fsdp']' returned non-zero exit status 1.",
+  "output_file": null,
+  "command": null
+}
